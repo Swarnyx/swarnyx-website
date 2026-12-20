@@ -10,7 +10,7 @@ export const site = {
   name: 'Swarnyx Technologies', // GST-registered name: used in the logo, big headings and page titles
   legalName: 'Swarnyx Technologies Private Limited',
   tagline: 'Manpower & Workforce Solutions',
-  domain: '', // e.g. 'https://www.swarnyx.com' — used for SEO tags
+  domain: 'https://www.swarnyx.com', // used for SEO tags (canonical links, sitemap)
 
   contact: {
     email: 'contactus@swarnyx.com',

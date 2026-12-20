@@ -42,7 +42,7 @@ export default function useSeo({ title: titleEn, description, path = '' }) {
         link.rel = 'canonical'
         document.head.appendChild(link)
       }
-      link.href = site.domain.replace(/\/$/, '') + path
+      link.href = site.domain.replace(/\/$/, '') + path.replace(/\/?$/, '/')
       setMeta('property', 'og:image', site.domain.replace(/\/$/, '') + '/brand/swarnyx-logo-full.png')
     }
   }, [title, description, path])

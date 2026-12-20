@@ -19,7 +19,7 @@ function page(entry, url) {
   const title = pageTitle(entry)
   let head = `<title>${esc(title)}</title>\n    <meta name="description" content="${esc(entry.description)}" />\n` +
     `    <meta property="og:title" content="${esc(title)}" />\n    <meta property="og:description" content="${esc(entry.description)}" />\n    <meta property="og:type" content="website" />`
-  if (domain && entry.path) head += `\n    <link rel="canonical" href="${domain}${entry.path}" />\n    <meta property="og:image" content="${domain}/brand/swarnyx-logo-full.png" />`
+  if (domain && entry.path) head += `\n    <link rel="canonical" href="${domain}${entry.path.replace(/\/?$/, '/')}" />\n    <meta property="og:image" content="${domain}/brand/swarnyx-logo-full.png" />`
   return template
     .replace(/<title>[\s\S]*?<\/title>\s*<meta name="description"[^>]*>/, head)
     .replace('<div id="root"></div>', `<div id="root">${render(url)}</div>`)

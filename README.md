@@ -105,3 +105,11 @@ src/
   pages/    Home, About, Services, Industries, WhyChooseUs, Careers, Contact, FAQ, NotFound
   lib/      useSeo (titles + meta per page), submitForm (posting + validation)
 ```
+
+## Own domain (www.swarnyx.com)
+
+`public/CNAME` holds `www.swarnyx.com`. While that file exists the site builds for the
+domain root, so the old `github.io/swarnyx-website/` address stops working.
+GitHub → Settings → Pages → Custom domain: `www.swarnyx.com`, then tick **Enforce HTTPS**.
+GoDaddy DNS: four A records for `@` (185.199.108.153, 185.199.109.153, 185.199.110.153,
+185.199.111.153) and a CNAME `www` → `<account-name>.github.io` (the GitHub account or organization that owns the repo). Leave MX/TXT (email) records alone.
